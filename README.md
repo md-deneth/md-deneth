@@ -1,3 +1,4 @@
+
 # 👋 Hey there! I'm Buddhima Deneth
 
 ### 💻 IT Undergraduate | Cybersecurity Enthusiast | Technology Explorer
@@ -12,8 +13,8 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 
 ## 🚀 About Me
 
-- 🔧 Interested in Computer Hardware & Laptop Repair
 - 🎓 Studying BSc (Hons) Cybersecurity
+- 🔧 Interested in Computer Hardware & Laptop Chip lavel Repair
 - 🔐 Interested in Cybersecurity & Ethical Hacking
 - 🌐 Exploring Computer Networking & Infrastructure
 - 💻 Practicing Java, Python & SQL
@@ -26,21 +27,19 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 ## 🎯 My Interests
 
 - 🔧 Computer Hardware & Troubleshooting
-- 🔧 Laptop Repair
+- 🔧 Laptop Chip Level Repair
 - 🔐 Cybersecurity & Ethical Hacking
 - 🌐 Networking & Network Security
 - 💻 Software Development
 - 🐧 Linux & System Administration
 - ☁️ Cloud Computing
 
-
-
 ---
 
 ## 🛠️ Skills & Extras
 
 - 🔧 Computer Hardware Troubleshooting
-- 🔧 Laptop Repair
+- 🔧 Laptop Chip Level Repair
 - 🔐 Cybersecurity Fundamentals
 - 🌐 Networking Fundamentals
 - ☕ Java Programming
@@ -48,24 +47,26 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 - 🗄️ Database Management (MySQL, SQL)
 - 🐧 Linux Fundamentals
 - 🖥️ Windows Administration
-- 🔧 Computer Hardware Troubleshooting
 - 🔄 Git & GitHub
 
 ---
 
-\<h2 align="center">⚙️ Tools & Technologies\</h2>
+## ⚙️ Tools & Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode,idea,linux,windows&perline=6](https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode,idea,linux,windows\&perline=6)" alt="My Technology Skills" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 📌 Featured Projects
-
-\<p align="center">
-&#x20; \<i>Building practical projects and documenting my technical journey.\</i>
-\</p>
 
 - 🔐 Cybersecurity Labs
 - 🐍 Python Automation Projects
@@ -76,29 +77,20 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 
 ---
 
-\<h2 align="center">📊 GitHub Statistics\</h2>
+## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=md-deneth&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=md-deneth\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=md-deneth&show_icons=true&theme=tokyonight&hide_border=true)
 
----
-
-\<h2 align="center">🌐 Connect With Me\</h2>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/md-deneth](https://github.com/md-deneth)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Learn Continuously | Build Practically | Improve Every Day\</b>
-\</p>
+## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/md-deneth)
+
+---
+
+### 💡 Learn Continuously | Build Practically | Improve Every Day
+
+⭐ Thanks for visiting my profile!
