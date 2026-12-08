@@ -25,17 +25,22 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 
 ## 🎯 My Interests
 
+- 🔧 Computer Hardware & Troubleshooting
+- 🔧 Laptop Repair
 - 🔐 Cybersecurity & Ethical Hacking
 - 🌐 Networking & Network Security
 - 💻 Software Development
 - 🐧 Linux & System Administration
 - ☁️ Cloud Computing
-- 🔧 Computer Hardware & Troubleshooting
+
+
 
 ---
 
 ## 🛠️ Skills & Extras
 
+- 🔧 Computer Hardware Troubleshooting
+- 🔧 Laptop Repair
 - 🔐 Cybersecurity Fundamentals
 - 🌐 Networking Fundamentals
 - ☕ Java Programming
@@ -48,15 +53,19 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 
 ---
 
-## ⚙️ Tools & Technologies
+\<h2 align="center">⚙️ Tools & Technologies\</h2>
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,java,mysql,html,css,js,linux,ubuntu,kali,windows,Mac,git,github,vscode,idea,aws,docker&perline=8](https://skillicons.dev/icons?i=python,java,mysql,html,css,js,linux,ubuntu,kali,windows,Mac,git,github,vscode,idea,aws,docker\&perline=8)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode,idea,linux,windows&perline=6](https://skillicons.dev/icons?i=java,python,mysql,html,css,js,git,github,vscode,idea,linux,windows\&perline=6)" alt="My Technology Skills" />
+\</p>
 
 ---
 
 ## 📌 Featured Projects
 
-\<p align="center">   \<i>Building practical projects and documenting my technical journey.\</i> \</p>
+\<p align="center">
+&#x20; \<i>Building practical projects and documenting my technical journey.\</i>
+\</p>
 
 - 🔐 Cybersecurity Labs
 - 🐍 Python Automation Projects
@@ -67,21 +76,29 @@ Curious by nature 🧠, I enjoy exploring new technologies, experimenting with d
 
 ---
 
-## 📊 GitHub Statistics
+\<h2 align="center">📊 GitHub Statistics\</h2>
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=md-deneth&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=md-deneth\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth\&layout=compact\&theme=transparent\&hide_border=true)" height="165" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=md-deneth&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=md-deneth\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=md-deneth\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
 \</p>
 
 ---
 
-## 🌐 Connect With Me
+\<h2 align="center">🌐 Connect With Me\</h2>
 
-\<p align="center">   \<a href="[https://github.com/md-deneth](https://github.com/md-deneth)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/md-deneth](https://github.com/md-deneth)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<p align="center">   \<b>💡 Learn Continuously | Build Practically | Improve Every Day\</b> \</p>
+\<p align="center">
+&#x20; \<b>💡 Learn Continuously | Build Practically | Improve Every Day\</b>
+\</p>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
